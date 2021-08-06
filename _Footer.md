@@ -1,1 +1,1 @@
-[Home](https://github.com/Troxteam/php_case/wiki)
+[Home](wiki)
